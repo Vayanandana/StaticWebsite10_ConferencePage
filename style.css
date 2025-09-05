@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.conference-Image {
+    height: 47vh;
+    width: 100vw;
+}
+
+.conference-text-container {
+    padding: 20px;
+    text-align: center;
+}
+
+.conference-main-heading {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 35px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.conference-main-description {
+    color: #5a7184;
+    font-family: "Roboto";
+    font-size: 15px;
+    padding: 10px;
+}
+
+.video-deatils {
+    height: 30vh;
+    width: 100vw;
+}
+
+.conference-deatails-text-container {
+    text-align: center;
+    padding: 10px;
+}
+
+.deatails-text-main-heading {
+    color: #183b56;
+    font-family: "Roboto";
+    font-size: 25px;
+    font-weight: bold;
+    padding: 10px;
+
+
+}
+
+.deatails-text-main-paragraph {
+    color: #5a7184;
+    font-family: "Roboto";
+    font-size: 13px;
+}
+
+.deatails-text-heading {
+    color: #183b56;
+    text-align: center;
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: bold;
+    padding: 5px;
+    margin: 10px;
+    margin-bottom: 5px;
+}
+
+.deatails-text-paragraph {
+    color: #5a7184;
+    font-family: "Roboto";
+    font-size: 12px;
+    padding: 5px;
+    margin: 10px;
+    margin-top: 5px;
+}
